@@ -1,16 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512"><svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_1359_326)">
-<rect width="512" height="512" rx="26.5974" fill="white"></rect>
-<circle cx="114.369" cy="239.377" r="21.0672" fill="#160B2E" stroke="#160B2E" stroke-width="0.421428"></circle>
-<circle cx="377.683" cy="215.439" r="21.0672" fill="#160B2E" stroke="#160B2E" stroke-width="0.421428"></circle>
-<path d="M198.151 -35.9071L302.55 197.374C314.243 223.503 299.107 253.798 271.192 260.138C250.923 264.742 230.118 254.98 220.704 236.449L220.093 235.248" stroke="#160B2E" stroke-width="22.6078" stroke-linecap="round"></path>
-<path d="M-3.32463 319.169L64.2278 325.205C147.896 332.681 229.437 357.084 312.995 365.706C319.624 366.39 325.954 366.775 331.803 366.775C350.011 366.775 370.158 363.415 388.638 359.055C413.715 353.137 415.824 321.196 392.936 309.364C384.622 305.066 374.782 304.875 366.308 308.849L362.015 310.862C332.382 324.756 331.297 366.505 360.167 381.921L376.412 390.595C378.633 391.781 380.943 392.794 383.32 393.625L541.257 448.832" stroke="#160B2E" stroke-width="22.6078" stroke-linecap="round"></path>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1815_157)">
+<rect width="512" height="512" rx="26.5974" fill="#FFF8ED"/>
+<path d="M229.52 0.275879L228.699 27.5078L236.452 73.3988L240.937 125.173L246.76 170.056L247.079 247.415L245.96 254.643L241.391 263.552L231.459 270.612L205.713 279.185L201.181 279.488L189.489 271.621L177.204 266.141L176.632 254.878L179.779 242.674L178.65 239.346" stroke-width="20.1719" stroke-linecap="round" stroke-linejoin="round" stroke="#040015"/>
+<path d="M365.892 258.106L365.173 258.072" stroke-width="27.0345" stroke-linecap="round" stroke-linejoin="round" stroke="#040015"/>
+<path d="M112.828 240.624L112.959 240.893" stroke-width="27.0345" stroke-linecap="round" stroke-linejoin="round" stroke="#040015"/>
+<path d="M249.299 418.525L266.455 421.853L275.737 426.795L279.217 427.501L302.643 426.66L322.536 427.568L334.626 434.225L344.291 437.52L353.191 433.721L367.966 429.922L377.807 423.231L382.346 422.088L385.909 422.761L394.919 419.129L401.482 415.095L408.038 414.961L409.863 411.296L412.691 399.193L412.556 383.257L408.461 377.542L403.187 375.457L397.965 375.861L390.794 380.232L375.511 386.821L370.851 393.377L361.095 411.464L359.286 417.415L359.673 430.157L362.826 442.495L367.785 450.362L375.427 448.58L382.346 444.681L390.132 444.849L399.845 459.81L404.945 461.793L408.172 460.112L416.554 452.077L437.196 446.967L447.531 441.251L451.128 440.512L449.585 440.209" stroke-width="20.1719" stroke-linecap="round" stroke-linejoin="round" stroke="#040015"/>
 </g>
 <defs>
-<clipPath id="clip0_1359_326">
-<rect width="512" height="512" rx="26.5974" fill="white"></rect>
+<clipPath id="clip0_1815_157">
+<rect width="512" height="512" rx="26.5974" fill="white"/>
 </clipPath>
 </defs>
-</svg></svg><style>@media (prefers-color-scheme: light) { :root { filter: none; } }
-@media (prefers-color-scheme: dark) { :root { filter: none; } }
-</style></svg>
+</svg>
