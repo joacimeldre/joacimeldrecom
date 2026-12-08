@@ -3,6 +3,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import { Image } from "astro:assets";
 import Adventure from "../content/images/page/about/Adventure.webp";
 import heyjoacimeldre from "../content/images/page/about/heyjoacimeldre.svg";
+import joacimeldredraws from "../content/images/page/about/joacimeldredraws.svg";
 import play from "../content/images/page/about/play.svg"
 
 export const prerender = true;
@@ -10,7 +11,7 @@ export const prerender = true;
 
 <BaseLayout
     title="About - Joacim Eldre"
-    description="Joacim Eldre is a boy (guy?) who designs, adventure, and love most things yellow."
+    description="Joacim Eldre is a boy (guy?) who designs, adventures, and loves most things yellow."
     image="/ogabout.png"
 >
     <section>
@@ -27,19 +28,25 @@ export const prerender = true;
             <p class="mt-6 typo-main">
                 And I like solving problems.
             </p>
-            <p class="mt-6 typo-main">
-            The joy in figuring out why something doesn't work and fixing it, ideally so it's better than before. To fine-tune and adjust until it's just right, when it looks and feels good to use.
-            </p>
-            <p class="mt-6 typo-main">
-                Or inventing something that previously didn't exist.
-            </p>
             <Image
                 src={heyjoacimeldre}
                 alt="A very accurate self portrait, me with big fluffy hair, drawing in the air with an Apple pencil."
                 class="mt-8 w-70"
             />
+            <p class="mt-6 typo-main">
+                The joy in figuring out why something doesn't work and fixing it, ideally so it's better than before. To fine-tune and adjust until it's just right, when it looks and feels good to use.
+            </p>
+            <p class="mt-6 typo-main">
+                Or inventing something that previously didn't exist.
+            </p>
             <p class="mt-8 typo-main">
-                I'm formally educated as a visual and game designer. I feel at home with structure and limitation, in functional and practical systems. My strongest skill is visualization, to form written and spoken language into shapes. I'm a visual thinker who often fall into unicorn positions, the doers. I like unicorns, there’s something about different beings that make me curious, and I like curiosity.            </p>
+                I'm formally educated as a visual and game designer. I feel at home with structure and limitation, in functional and practical systems. My strongest skill is visualization, to form written and spoken language into shapes. I'm a visual thinker who often fall into unicorn positions. A doer, who strangely prefer to do. Less talk, more do. I like unicorns, there’s something about different beings that make me curious, and curiosity can be a great thing when you let it.
+            </p>
+            <Image
+                src={joacimeldredraws}
+                alt="A very accurate self portrait, me with big fluffy hair, drawing a video game level on a piece of paper with a pen. A gameboy and a stack of polygonal shapes is on the table."
+                class="mt-8 w-90"
+            />
             <p class="mt-6 typo-main">
                 During most week days I design (and configure and manage, this is the not fun part) software in public healthcare. I'm working on remote patient care, and patient flow inside the hospital.
             </p>

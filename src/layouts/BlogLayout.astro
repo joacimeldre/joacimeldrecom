@@ -18,7 +18,7 @@ const croppedOgImage = ogSource
   : undefined;
 
 // Get the resolved image src for meta tags, always cropped to the 1200x630 OG ratio
-const imageUrl = croppedOgImage?.src || headerImage?.src || "/ogdefault.png";
+const imageUrl = croppedOgImage?.src || headerImage?.src || "/ogpost.png";
 
 const formattedDate = (() => {
   const pubDate = frontmatter.pubDate;
