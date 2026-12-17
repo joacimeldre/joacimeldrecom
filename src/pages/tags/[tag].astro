@@ -53,32 +53,30 @@ const { posts, tag } = Astro.props as {
 >
   <section>
     <div class="pt-16">
-      <h1
-        class="typo-display-xl mb-2"
-      >
-        Show entries tagged with
-      </h1>
-      <div class="flex flex-wrap gap-3 mt-2">
-        {
-          tags.map((t) => {
-            const isActive = t === tag;
-            const classes = isActive
-              ? "font-bold typo-main tag-link"
-              : "typo-main tag-link";
+        <p>
+        Show posts tagged with
+        </p>
+        <div class="flex flex-wrap gap-3 mt-2">
+            {
+              tags.map((t) => {
+                const isActive = t === tag;
+                const classes = isActive
+                  ? "font-bold typo-main tag-link"
+                  : "typo-main tag-link";
 
-            return (
-              <a class={classes} href={`/tags/${encodeURIComponent(tagToSlug(t))}`}>
-                {t}
-              </a>
-            );
-          })
-        }
-      </div>
-      <h2
+                return (
+                  <a class={classes} href={`/tags/${encodeURIComponent(tagToSlug(t))}`}>
+                    {t}
+                  </a>
+                );
+              })
+            }
+        </div>
+      <h1
         class="typo-display-xl max-w-xl mt-8"
       >
-        {tag}:
-      </h2>
+        {tag} posts
+      </h1>
       <ul class="mt-4">
         {
           posts.map((post) => (
