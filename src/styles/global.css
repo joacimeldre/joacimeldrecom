@@ -312,7 +312,7 @@ a.logo-link {
   }
 
   .typo-display-lg {
-    @apply text-3xl text-balance font-semibold font-display text-base-900 leading-[1.18] tracking-[-0.005em];
+    @apply text-3xl text-balance font-normal font-display text-base-900 leading-[1.18] tracking-[-0.005em];
   }
 
   /* Main: long-form and primary content */
@@ -355,6 +355,7 @@ a.logo-link {
     @apply no-underline text-inherit;
     text-decoration: none !important;
     font-style: normal !important;
+    font-weight: inherit !important;
     position: static;
     width: auto;
   }
@@ -389,11 +390,11 @@ a.logo-link {
   }
 
   .toc-toggle-glyph::before {
-    content: "−";
+    content: "Close";
   }
 
   #table-of-contents[data-open="false"] .toc-toggle-glyph::before {
-    content: "+";
+    content: "Open";
   }
 
   #table-of-contents .toc-toggle:hover .toc-toggle-glyph {
@@ -564,6 +565,7 @@ a.logo-link {
     margin-bottom: 1em !important;
     font-size: clamp(1.6rem, 1.5rem + 0.5vw, 1.9rem) !important;
     line-height: 1.16 !important;
+    font-weight: 400 !important;
   }
 
   .typo-prose.prose h2 {
@@ -571,6 +573,7 @@ a.logo-link {
     margin-bottom: 1em !important;
     font-size: clamp(1.4rem, 1.32rem + 0.32vw, 1.56rem) !important;
     line-height: 1.2 !important;
+    font-weight: 400 !important;
   }
 
   .typo-prose.prose h3 {
@@ -578,12 +581,14 @@ a.logo-link {
     margin-bottom: 1em !important;
     font-size: clamp(1.24rem, 1.18rem + 0.2vw, 1.34rem) !important;
     line-height: 1.22 !important;
+    font-weight: 400 !important;
   }
 
   .typo-prose.prose h4,
   .typo-prose.prose h5,
   .typo-prose.prose h6 {
     margin-bottom: 1em !important;
+    font-weight: 400 !important;
   }
 
   .prose p,
@@ -598,6 +603,10 @@ a.logo-link {
   }
 
   .typo-prose.prose :is(h1, h2, h3, h4, h5, h6) + p {
+    margin-top: 0.2em !important;
+  }
+
+  .typo-prose.prose :is(h1, h2, h3, h4, h5, h6) + :is(h1, h2, h3, h4, h5, h6) {
     margin-top: 0.2em !important;
   }
 
