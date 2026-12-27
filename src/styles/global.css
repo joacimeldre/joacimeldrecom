@@ -239,6 +239,20 @@ a.logo-link {
   text-decoration: none;
 }
 
+/* Defined with @utility (rather than a plain class in @layer utilities) so
+   they can be composed into other classes via @apply, e.g. .page-content. */
+@utility typo-display-xl {
+  @apply text-4xl text-balance font-normal font-display text-base-900 leading-[1.12] tracking-[-0.01em];
+}
+
+@utility typo-display-lg {
+  @apply text-3xl text-balance font-normal font-display text-base-900 leading-[1.18] tracking-[-0.005em];
+}
+
+@utility typo-main {
+  @apply text-xl text-base-900 leading-[1.55] tracking-[0.002em];
+}
+
 /* Markdown blockquotes: rotate through the same accent palette as links. */
 :is(.prose, .typo-prose) blockquote {
   --quote-accent: currentColor;
@@ -307,21 +321,9 @@ a.logo-link {
     transform: translate(-50%, -50%);
   }
 
-  .typo-display-xl {
-    @apply text-4xl text-balance font-normal font-display text-base-900 leading-[1.12] tracking-[-0.01em];
-  }
-
-  .typo-display-lg {
-    @apply text-3xl text-balance font-normal font-display text-base-900 leading-[1.18] tracking-[-0.005em];
-  }
-
   /* Main: long-form and primary content */
   .typo-main-size {
     @apply text-xl leading-[1.55];
-  }
-
-  .typo-main {
-    @apply text-xl text-base-900 leading-[1.55] tracking-[0.002em];
   }
 
   .typo-main-muted {
@@ -348,6 +350,35 @@ a.logo-link {
   /* Prose: markdown/content body */
   .typo-prose {
     @apply prose text-xl text-base-900 leading-[1.55] tracking-[0.002em];
+  }
+
+  /* Shared static copy: used for the About/Contact/AI-use pages and the
+     post title/description block, so headings, paragraphs, lists, and
+     images get consistent spacing without repeating typo-* + margin
+     classes on every element. */
+  .page-content > h1 {
+    @apply typo-display-xl;
+  }
+
+  .page-content > h2 {
+    @apply typo-display-lg mt-8 mb-4;
+  }
+
+  .page-content > p {
+    @apply typo-main mt-6;
+  }
+
+  .page-content > h1 + p {
+    @apply mt-3;
+  }
+
+  .page-content > ul,
+  .page-content > ol {
+    @apply typo-main mt-6 list-disc list-inside space-y-2;
+  }
+
+  .page-content > img {
+    @apply mt-8;
   }
 
   /* Heading anchor links */
@@ -669,18 +700,6 @@ a.logo-link {
 
   .prose input[type="checkbox"]:checked {
     @apply bg-base-900 ring-base-900 ring-2;
-  }
-
-  .inline-highlight::-moz-selection,
-  .inline-highlight::selection,
-  .prose mark::-moz-selection,
-  .prose mark::selection {
-    background-color: var(--selection-highlight, #fde68a);
-    color: inherit;
-  }
-
-  .inline-highlight-chip {
-    @apply px-1 rounded;
   }
 
   .prose mark {

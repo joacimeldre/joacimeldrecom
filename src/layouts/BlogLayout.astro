@@ -47,12 +47,12 @@ const formattedDate = (() => {
   <section>
     <div class="pt-16 max-w-3xl">
       <div>
-        <div class="mx-auto">
-          <h1 class="typo-display-xl">
+        <div class="page-content mx-auto">
+          <h1>
             {frontmatter.title}
             {isDraft && import.meta.env.DEV && " (draft)"}
           </h1>
-          <p class="mt-3 typo-main">
+          <p>
             {frontmatter.description}
           </p>
           {headerImage && (
